@@ -36,11 +36,11 @@ Based in Los Angeles. Online as **zer0** ([@script_kiddie](https://x.com/script_
 
 A few favorites from a hillside portrait session.
 
-<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/2"><img src="photography/shade.jpg" alt="Portrait in dappled shade" width="49%"></a>
-<a href="https://x.com/script_kiddie/status/2110673934299582910/photo/2"><img src="photography/sky.jpg" alt="Portrait with arms raised against open sky" width="49%"></a>
+<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/2"><img src="photography/shade.jpg" alt="Portrait in dappled shade" width="260"></a>
+<a href="https://x.com/script_kiddie/status/2110673934299582910/photo/2"><img src="photography/sky.jpg" alt="Portrait with arms raised against open sky" width="260"></a>
 <br>
-<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/4"><img src="photography/cactus.jpg" alt="Seated portrait among prickly pear" width="49%"></a>
-<a href="https://x.com/script_kiddie/status/2110673934299582910/photo/3"><img src="photography/railing.jpg" alt="Profile portrait on a hillside railing" width="49%"></a>
+<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/4"><img src="photography/cactus.jpg" alt="Seated portrait among prickly pear" width="260"></a>
+<a href="https://x.com/script_kiddie/status/2110673934299582910/photo/3"><img src="photography/railing.jpg" alt="Profile portrait on a hillside railing" width="260"></a>
 
 More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X](https://x.com/script_kiddie/status/2110673912766025881).
 
