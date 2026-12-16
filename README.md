@@ -58,9 +58,9 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 <br>
 <strong>Veneer</strong> — find, change, and replace app icons on macOS.
 <br><br>
-<img src="work/peptide.jpg" alt="Titrate promo, three phones showing weight, the dose calculator, and the peptide library" width="400">
+<img src="work/peptide.jpg" alt="Titrate promo showing the home screen and health trends" width="400">
 <br>
-<strong>Titrate</strong> — in development, not public yet.
+<strong>Titrate</strong> — dose tracking, reminders, and health trends for iOS and Android. In development, not public yet.
 <br><br>
 <a href="https://github.com/nuhrds01-cmd/omarchy-koi-pond-dracula-theme"><img src="work/koi.jpg" alt="Koi Pond Dracula desktop, pixel koi over a dark pond with two themed terminals" width="400"></a>
 <br>
