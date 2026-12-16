@@ -34,8 +34,7 @@
 │                       <strong>Personal Hub:</strong> <a href="https://steph3n.cc">steph3n.cc</a>                       │
 │                                                                      │
 │       <strong>Offline:</strong> Street &amp; portrait photography, Pokémon slabs on       │
-│   <a href="https://courtyard.io/user/thepokepond">Courtyard</a>, Cre8tions collectibles on <a href="https://drip.haus/cre8tions/collectibles/all">Drip.Haus</a>, and wrenching on   │
-│                          an E64 BMW M6 V10.                          │
+│         <a href="https://courtyard.io/user/thepokepond">Courtyard</a>, and Cre8tions collectibles on <a href="https://drip.haus/cre8tions/collectibles/all">Drip.Haus</a>.          │
 │                                                                      │
 ╚──────────────────────────────────────────────────────────────────────╝</pre>
 
@@ -87,7 +86,7 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 | **Languages & UI** | Swift, SwiftUI, Python, PowerShell, HTML/CSS, JavaScript |
 | **Local AI & Dev** | Ollama, Qwen, Git, macOS 14+ (M1 Pro), Linux, Windows 11 |
 | **Privacy & OpSec** | Self-custody (XMR, BTC, ETH, SOL), Brave, F-Droid / Obtainium |
-| **Hardware** | 14" MacBook Pro (M1 Pro) · Acer Predator Helios Neo 16s (Core Ultra 9 275HX, RTX 5070 Ti) · Lenovo IdeaPad Flex 5 (Omarchy) · Galaxy Z Fold 7 · Pixel 6 Pro (GrapheneOS) |
+| **Hardware** | 14" MacBook Pro (M1 Pro) · Acer Predator Helios Neo 16s (Core Ultra 9 275HX, RTX 5070 Ti, 32 GB RAM) · Lenovo IdeaPad Flex 5 (Omarchy) · Galaxy Z Fold 7 · Pixel 6 Pro (GrapheneOS) |
 
 <div align="center">
 
