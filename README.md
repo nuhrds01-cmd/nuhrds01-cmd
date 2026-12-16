@@ -51,10 +51,10 @@
 
 A few favorites from a hillside portrait session.
 
-<table align="center">
-<tr><td><a href="https://x.com/script_kiddie/status/2110673912766025881/photo/2"><img src="photography/shade.jpg" alt="Portrait in dappled shade" width="260"></a></td><td><a href="https://x.com/script_kiddie/status/2110673934299582910/photo/2"><img src="photography/sky.jpg" alt="Portrait with arms raised against open sky" width="260"></a></td></tr>
-<tr><td><a href="https://x.com/script_kiddie/status/2110673912766025881/photo/4"><img src="photography/cactus.jpg" alt="Seated portrait among prickly pear" width="260"></a></td><td><a href="https://x.com/script_kiddie/status/2110673934299582910/photo/3"><img src="photography/railing.jpg" alt="Profile portrait on a hillside railing" width="260"></a></td></tr>
-</table>
+<p align="center">
+<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/2"><img src="photography/shade.jpg" alt="Portrait in dappled shade" width="260"></a> &nbsp; <a href="https://x.com/script_kiddie/status/2110673934299582910/photo/2"><img src="photography/sky.jpg" alt="Portrait with arms raised against open sky" width="260"></a><br>
+<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/4"><img src="photography/cactus.jpg" alt="Seated portrait among prickly pear" width="260"></a> &nbsp; <a href="https://x.com/script_kiddie/status/2110673934299582910/photo/3"><img src="photography/railing.jpg" alt="Profile portrait on a hillside railing" width="260"></a>
+</p>
 
 More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X](https://x.com/script_kiddie/status/2110673912766025881).
 
@@ -62,7 +62,7 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 
 ### `// featured projects`
 
-<table align="center">
+<table align="center" width="100%">
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/nuhrds01-cmd/Veneer"><img src="work/veneer.jpg" alt="Veneer promo, with the app window and a Dock of replaced icons" width="250"></a><br><strong><a href="https://github.com/nuhrds01-cmd/Veneer">Veneer</a></strong><br>Swap Finder and Dock icons via macOSicons. SwiftUI · macOS 14+ · v1.1</td>
 <td width="33%" align="center" valign="top"><img src="work/peptide.jpg" alt="Titrate promo showing the home screen and health trends" width="250"><br><strong>Titrate</strong><br>Track doses, reminders, and health trends. iOS and Android · In development, private.</td>
@@ -79,16 +79,12 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 
 <img src="https://cdn.simpleicons.org/swift/999999" alt="Swift" width="32"> &nbsp; <img src="https://cdn.simpleicons.org/python/999999" alt="Python" width="32"> &nbsp; <img src="https://cdn.simpleicons.org/javascript/999999" alt="JavaScript" width="32"> &nbsp; <img src="https://cdn.simpleicons.org/git/999999" alt="Git" width="32"> &nbsp; <img src="https://cdn.simpleicons.org/linux/999999" alt="Linux" width="32"> &nbsp; <img src="https://cdn.simpleicons.org/ollama/999999" alt="Ollama" width="32">
 
-</div>
-
 | Domain | Tools & Setup |
-| :--- | :--- |
+| :---: | :---: |
 | **Languages & UI** | Swift, SwiftUI, Python, PowerShell, HTML/CSS, JavaScript |
 | **Local AI & Dev** | Ollama, Qwen, Git, macOS 14+ (M1 Pro), Linux, Windows 11 |
 | **Privacy & OpSec** | Self-custody (XMR, BTC, ETH, SOL), Brave, F-Droid / Obtainium |
 | **Hardware** | 14" MacBook Pro (M1 Pro) · Acer Predator Helios Neo 16s (Core Ultra 9 275HX, RTX 5070 Ti, 32 GB RAM) · Lenovo IdeaPad Flex 5 (Omarchy) · Galaxy Z Fold 7 · Pixel 6 Pro (GrapheneOS) |
-
-<div align="center">
 
 <pre align="center">───────────────  ◆  ───────────────</pre>
 
