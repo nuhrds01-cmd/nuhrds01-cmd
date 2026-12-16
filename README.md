@@ -2,11 +2,14 @@
 
 # Stephen Castel (`steph3n`)
 
-**Builder · macOS & Local AI Tinkerer · Street & Portrait Photographer**
+**Behavioral Health Tech · Builder · Street & Portrait Photographer**
 
 [![Website](https://img.shields.io/badge/steph3n.cc-111111?style=for-the-badge&logo=safari&logoColor=white)](https://steph3n.cc)
-[![X / Twitter](https://img.shields.io/badge/@Cre8tionsX-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Cre8tionsX)
+[![X / Twitter](https://img.shields.io/badge/@script__kiddie-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/script_kiddie)
+[![Instagram](https://img.shields.io/badge/@steph3n.cc-111111?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/steph3n.cc)
 [![YouTube](https://img.shields.io/badge/@cre8tions.x-111111?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@cre8tions.x)
+[![Telegram](https://img.shields.io/badge/@psa__10-111111?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/psa_10)
+[![Drip.Haus](https://img.shields.io/badge/Drip.Haus-111111?style=for-the-badge)](https://drip.haus/cre8tions/collectibles/all)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/steph3ncastel)
 [![Email](https://img.shields.io/badge/iam@steph3n.cc-111111?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:iam@steph3n.cc)
 
@@ -16,12 +19,13 @@
 
 ### `// about`
 
-Based in Los Angeles. I build lightweight, privacy-respecting tools to remove friction from daily workflows—ranging from native macOS utilities to local LLM pipelines and custom pricing trackers.
+Based in Los Angeles. Online as **zer0** ([@script_kiddie](https://x.com/script_kiddie)) — behavioral health tech, reformed script kiddie, and street & portrait photographer. I build lightweight, privacy-respecting tools to remove friction from daily workflows, from native macOS utilities to local LLM pipelines and custom pricing trackers.
 
-- 🔭 **Currently building:** [Veneer](https://github.com/nuhrds01-cmd/Veneer) — a native SwiftUI app for macOS 14+ that scans installed applications and swaps Finder & Dock icons via the macOSicons API.
+- 🔭 **Currently building:** [Veneer](https://github.com/nuhrds01-cmd/Veneer) — a native SwiftUI app for macOS 14+ that scans installed applications and swaps Finder & Dock icons via the macOSicons API. Version 1.1 is on GitHub.
+- 🪟 **Also shipping:** [Win11-Gaming-Optimization](https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization) — personal Windows 11 gaming, USB, Wi-Fi, and GPU tuning for the Predator.
 - 🌐 **Personal Hub:** [steph3n.cc](https://steph3n.cc)
 - 🧠 **Tinkering with:** Local LLMs (Ollama / Qwen), agentic coding workflows, and self-custody crypto infrastructure.
-- 📸 **Offline:** Street & portrait photography, Pokémon slab market tracking ([Courtyard](https://courtyard.io/user/thepokepond)), and wrenching on an E64 BMW M6 V10.
+- 📸 **Offline:** Street & portrait photography ([Instagram](https://www.instagram.com/steph3n.cc)), Pokémon slab market tracking ([Courtyard](https://courtyard.io/user/thepokepond)), Cre8tions collectibles on [Drip.Haus](https://drip.haus/cre8tions/collectibles/all), and wrenching on an E64 BMW M6 V10.
 
 ---
 
@@ -29,10 +33,10 @@ Based in Los Angeles. I build lightweight, privacy-respecting tools to remove fr
 
 | Domain | Tools & Setup |
 | :--- | :--- |
-| **Languages & UI** | Swift, SwiftUI, Python, HTML/CSS, JavaScript |
-| **Local AI & Dev** | Ollama, Qwen, Git, macOS 14+ (M1 Pro), Linux |
+| **Languages & UI** | Swift, SwiftUI, Python, PowerShell, HTML/CSS, JavaScript |
+| **Local AI & Dev** | Ollama, Qwen, Git, macOS 14+ (M1 Pro), Linux, Windows 11 |
 | **Privacy & OpSec** | Self-custody (XMR, BTC, ETH, SOL), Brave, F-Droid / Obtainium |
-| **Hardware** | 14" MacBook Pro (M1 Pro) · Acer Predator Helios Neo 16s · Lenovo IdeaPad Flex 5 (Omarchy) · Galaxy Z Fold 7 · Pixel 6 Pro (GrapheneOS) |
+| **Hardware** | 14" MacBook Pro (M1 Pro) · Acer Predator Helios Neo 16s (Core Ultra 9 275HX, RTX 5070 Ti) · Lenovo IdeaPad Flex 5 (Omarchy) · Galaxy Z Fold 7 · Pixel 6 Pro (GrapheneOS) |
 
 ---
 
@@ -40,6 +44,9 @@ Based in Los Angeles. I build lightweight, privacy-respecting tools to remove fr
 
 <a href="https://github.com/nuhrds01-cmd/Veneer">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=nuhrds01-cmd&repo=Veneer&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Veneer Repo Card" />
+</a>
+<a href="https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nuhrds01-cmd&repo=Win11-Gaming-Optimization&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Win11 Gaming Optimization Repo Card" />
 </a>
 
 ---
