@@ -58,7 +58,7 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 <br><br>
 <img src="work/peptide.jpg" alt="Peptide Tracker promo, three phones showing weight, the dose calculator, and the peptide library" width="400">
 <br>
-<strong>Peptide Tracker</strong> — placeholder name, still a work in progress. Dose calculator, logging, and a peptide library for iOS and Android. In development, and not available to the public yet.
+<strong>Peptide Tracker</strong> — placeholder name. In development, not public yet.
 <br><br>
 <a href="https://github.com/nuhrds01-cmd/omarchy-koi-pond-dracula-theme"><img src="work/koi.jpg" alt="Koi Pond Dracula desktop, pixel koi over a dark pond with two themed terminals" width="400"></a>
 <br>
