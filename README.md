@@ -32,7 +32,7 @@ Based in Los Angeles. I build lightweight, privacy-respecting tools to remove fr
 | **Languages & UI** | Swift, SwiftUI, Python, HTML/CSS, JavaScript |
 | **Local AI & Dev** | Ollama, Qwen, Git, macOS 14+ (M1 Pro), Linux |
 | **Privacy & OpSec** | Self-custody (XMR, BTC, ETH, SOL), Brave, F-Droid / Obtainium |
-| **Hardware** | 14" MacBook Pro (M1 Pro) · Acer Predator Helios Neo 16s · Galaxy Z Fold 7 |
+| **Hardware** | 14" MacBook Pro (M1 Pro) · Acer Predator Helios Neo 16s · Lenovo IdeaPad Flex 5 (Omarchy) · Galaxy Z Fold 7 · Pixel 6 Pro (GrapheneOS) |
 
 ---
 
