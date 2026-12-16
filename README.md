@@ -64,7 +64,7 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 
 <table align="center" width="100%">
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://github.com/nuhrds01-cmd/Veneer"><img src="work/veneer.jpg" alt="Veneer promo, with the app window and a Dock of replaced icons" width="250"></a><br><strong><a href="https://github.com/nuhrds01-cmd/Veneer">Veneer</a></strong><br>Swap Finder and Dock icons via macOSicons. SwiftUI · macOS 14+ · v1.1</td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/nuhrds01-cmd/Veneer"><img src="work/veneer.jpg" alt="Veneer 1.2 for macOS with Dock preview" width="250"></a><br><strong><a href="https://github.com/nuhrds01-cmd/Veneer">Veneer</a></strong><br>Preview custom icons in your Dock, apply them together, and save profiles. macOS 14+ · <a href="https://github.com/nuhrds01-cmd/Veneer/releases/tag/v1.2.0">v1.2.0</a></td>
 <td width="33%" align="center" valign="top"><img src="work/peptide.jpg" alt="Titrate promo showing the home screen and health trends" width="250"><br><strong>Titrate</strong><br>Track doses, reminders, and health trends. iOS and Android · In development, private.</td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/nuhrds01-cmd/omarchy-koi-pond-dracula-theme"><img src="work/koi.jpg" alt="Koi Pond Dracula desktop, pixel koi over a dark pond with two themed terminals" width="250"></a><br><strong><a href="https://github.com/nuhrds01-cmd/omarchy-koi-pond-dracula-theme">Koi Pond Dracula</a></strong><br>An Omarchy desktop with animated pixel koi and themed terminals.</td>
 </tr>
