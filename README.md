@@ -122,3 +122,7 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nuhrds01-cmd&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&hide_rank=true)
 
 </div>
+
+<p align="center">
+  <img src="steph3n.svg" alt="steph3n in ASCII art" width="100%">
+</p>
