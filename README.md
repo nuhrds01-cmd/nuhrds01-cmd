@@ -48,6 +48,26 @@ More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X
 
 ---
 
+### `// work`
+
+<div align="center">
+
+<a href="https://github.com/nuhrds01-cmd/Veneer"><img src="work/veneer.jpg" alt="Veneer promo, with the app window and a Dock of replaced icons" width="400"></a>
+<br>
+<strong>Veneer</strong> — find, change, and replace app icons on macOS.
+<br><br>
+<a href="https://github.com/nuhrds01-cmd/peptide-tracker"><img src="work/peptide.jpg" alt="Peptide Tracker promo, three phones showing weight, the dose calculator, and the peptide library" width="400"></a>
+<br>
+<strong>Peptide Tracker</strong> — dose calculator, logging, and a peptide library for iOS and Android.
+<br><br>
+<a href="https://github.com/nuhrds01-cmd/omarchy-koi-pond-dracula-theme"><img src="work/koi.jpg" alt="Koi Pond Dracula desktop, pixel koi over a dark pond with two themed terminals" width="400"></a>
+<br>
+<strong>Koi Pond Dracula</strong> — dark Omarchy theme with an animated pixel-art koi pond.
+
+</div>
+
+---
+
 ### `// stack & environment`
 
 | Domain | Tools & Setup |
