@@ -19,9 +19,11 @@
 
 ---
 
+<div align="center">
+
 ### `// about`
 
-<pre>╔──────────────────────────────────────────────────────────────────────╗
+<pre align="center">╔──────────────────────────────────────────────────────────────────────╗
 │                                                                       │
 │  Based in Los Angeles. Online as zer0 (<a href="https://x.com/script_kiddie">@script_kiddie</a>) — behavioral   │
 │      health tech, reformed script kiddie, and street &amp; portrait       │
@@ -51,6 +53,8 @@
 │                          an E64 BMW M6 V10.                           │
 │                                                                       │
 ╚──────────────────────────────────────────────────────────────────────╝</pre>
+
+</div>
 
 ---
 
