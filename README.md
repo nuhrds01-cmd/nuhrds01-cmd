@@ -23,7 +23,7 @@
 
 Based in Los Angeles. Online as **zer0** ([@script_kiddie](https://x.com/script_kiddie)) — behavioral health tech, reformed script kiddie, and street & portrait photographer. I build lightweight, privacy-respecting tools to remove friction from daily workflows, from native macOS utilities to local LLM pipelines and custom pricing trackers.
 
-- 🔭 **Currently building:** [Veneer](https://github.com/nuhrds01-cmd/Veneer) — a native SwiftUI app for macOS 14+ that scans installed applications and swaps Finder & Dock icons via the macOSicons API. Version 1.1 is on GitHub.
+- 🔭 **Currently building:** [Veneer](https://github.com/nuhrds01-cmd/Veneer) — a native SwiftUI app for macOS 14+ that scans installed applications and swaps Finder & Dock icons via the macOSicons API. Version 1.1 is on GitHub. Also building **Titrate**, a dose tracking and health trends app for iOS and Android (in development, not public yet).
 - 🐧 **Also shipping:** [libfprint-egis0576](https://github.com/nuhrds01-cmd/libfprint-egis0576) — a libfprint driver for the EgisTec EH576 (`1c7a:0576`), with an Arch/Omarchy PKGBUILD.
 - 🪟 **Also shipping:** [Win11-Gaming-Optimization](https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization) — personal Windows 11 gaming, USB, Wi-Fi, and GPU tuning for the Predator.
 - 🌐 **Personal Hub:** [steph3n.cc](https://steph3n.cc)
