@@ -26,7 +26,25 @@ Based in Los Angeles. Online as **zer0** ([@script_kiddie](https://x.com/script_
 - 🪟 **Also shipping:** [Win11-Gaming-Optimization](https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization) — personal Windows 11 gaming, USB, Wi-Fi, and GPU tuning for the Predator.
 - 🌐 **Personal Hub:** [steph3n.cc](https://steph3n.cc)
 - 🧠 **Tinkering with:** Local LLMs (Ollama / Qwen), agentic coding workflows, and self-custody crypto infrastructure.
-- 📸 **Offline:** Street & portrait photography ([Instagram](https://www.instagram.com/steph3n.cc)), Pokémon slab market tracking ([Courtyard](https://courtyard.io/user/thepokepond)), Cre8tions collectibles on [Drip.Haus](https://drip.haus/cre8tions/collectibles/all), and wrenching on an E64 BMW M6 V10.
+- 📸 **Offline:** Street & portrait photography, Pokémon slab market tracking ([Courtyard](https://courtyard.io/user/thepokepond)), Cre8tions collectibles on [Drip.Haus](https://drip.haus/cre8tions/collectibles/all), and wrenching on an E64 BMW M6 V10.
+
+---
+
+### `// photography`
+
+<div align="center">
+
+A few favorites from a hillside portrait session.
+
+<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/2"><img src="photography/shade.jpg" alt="Portrait in dappled shade" width="49%"></a>
+<a href="https://x.com/script_kiddie/status/2110673934299582910/photo/2"><img src="photography/sky.jpg" alt="Portrait with arms raised against open sky" width="49%"></a>
+<br>
+<a href="https://x.com/script_kiddie/status/2110673912766025881/photo/4"><img src="photography/cactus.jpg" alt="Seated portrait among prickly pear" width="49%"></a>
+<a href="https://x.com/script_kiddie/status/2110673934299582910/photo/3"><img src="photography/railing.jpg" alt="Profile portrait on a hillside railing" width="49%"></a>
+
+More on [Instagram](https://www.instagram.com/steph3n.cc) and the full set on [X](https://x.com/script_kiddie/status/2110673912766025881).
+
+</div>
 
 ---
 
