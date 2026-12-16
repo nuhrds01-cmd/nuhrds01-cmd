@@ -22,34 +22,34 @@
 ### `// about`
 
 <pre>╔──────────────────────────────────────────────────────────────────────╗
-│                                                                      │
-│  Based in Los Angeles. Online as zer0 (<a href="https://x.com/script_kiddie">@script_kiddie</a>) — behavioral  │
-│  health tech, reformed script kiddie, and street &amp; portrait          │
-│  photographer. I build lightweight, privacy-respecting tools to      │
-│  remove friction from daily workflows, from native macOS utilities   │
-│  to local LLM pipelines and custom pricing trackers.                 │
-│                                                                      │
-│  <strong>Currently building:</strong> <a href="https://github.com/nuhrds01-cmd/Veneer">Veneer</a> — a native SwiftUI app for macOS 14+     │
-│  that scans installed applications and swaps Finder &amp; Dock icons     │
-│  via the macOSicons API. Version 1.1 is on GitHub. Also building     │
-│  Titrate, a dose tracking and health trends app for iOS and Android  │
-│  (in development, not public yet).                                   │
-│                                                                      │
-│  <strong>Also shipping:</strong> <a href="https://github.com/nuhrds01-cmd/libfprint-egis0576">libfprint-egis0576</a> — a libfprint driver for the      │
-│  EgisTec EH576 (1c7a:0576), with an Arch/Omarchy PKGBUILD.           │
-│                                                                      │
-│  <strong>Also shipping:</strong> <a href="https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization">Win11-Gaming-Optimization</a> — personal Windows 11      │
-│  gaming, USB, Wi-Fi, and GPU tuning for the Predator.                │
-│                                                                      │
-│  <strong>Personal Hub:</strong> <a href="https://steph3n.cc">steph3n.cc</a>                                            │
-│                                                                      │
-│  <strong>Tinkering with:</strong> Local LLMs (Ollama / Qwen), agentic coding          │
-│  workflows, and self-custody crypto infrastructure.                  │
-│                                                                      │
-│  <strong>Offline:</strong> Street &amp; portrait photography, Pokémon slabs on            │
-│  <a href="https://courtyard.io/user/thepokepond">Courtyard</a>, Cre8tions collectibles on <a href="https://drip.haus/cre8tions/collectibles/all">Drip.Haus</a>, and wrenching on    │
-│  an E64 BMW M6 V10.                                                  │
-│                                                                      │
+│                                                                       │
+│  Based in Los Angeles. Online as zer0 (<a href="https://x.com/script_kiddie">@script_kiddie</a>) — behavioral   │
+│      health tech, reformed script kiddie, and street &amp; portrait       │
+│    photographer. I build lightweight, privacy-respecting tools to     │
+│   remove friction from daily workflows, from native macOS utilities   │
+│          to local LLM pipelines and custom pricing trackers.          │
+│                                                                       │
+│    <strong>Currently building:</strong> <a href="https://github.com/nuhrds01-cmd/Veneer">Veneer</a> — a native SwiftUI app for macOS 14+    │
+│    that scans installed applications and swaps Finder &amp; Dock icons    │
+│    via the macOSicons API. Version 1.1 is on GitHub. Also building    │
+│  Titrate, a dose tracking and health trends app for iOS and Android   │
+│                   (in development, not public yet).                   │
+│                                                                       │
+│    <strong>Also shipping:</strong> <a href="https://github.com/nuhrds01-cmd/libfprint-egis0576">libfprint-egis0576</a> — a libfprint driver for the     │
+│       EgisTec EH576 (1c7a:0576), with an Arch/Omarchy PKGBUILD.       │
+│                                                                       │
+│    <strong>Also shipping:</strong> <a href="https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization">Win11-Gaming-Optimization</a> — personal Windows 11     │
+│         gaming, USB, Wi-Fi, and GPU tuning for the Predator.          │
+│                                                                       │
+│                       <strong>Personal Hub:</strong> <a href="https://steph3n.cc">steph3n.cc</a>                        │
+│                                                                       │
+│      <strong>Tinkering with:</strong> Local LLMs (Ollama / Qwen), agentic coding       │
+│          workflows, and self-custody crypto infrastructure.           │
+│                                                                       │
+│       <strong>Offline:</strong> Street &amp; portrait photography, Pokémon slabs on        │
+│   <a href="https://courtyard.io/user/thepokepond">Courtyard</a>, Cre8tions collectibles on <a href="https://drip.haus/cre8tions/collectibles/all">Drip.Haus</a>, and wrenching on    │
+│                          an E64 BMW M6 V10.                           │
+│                                                                       │
 ╚──────────────────────────────────────────────────────────────────────╝</pre>
 
 ---
