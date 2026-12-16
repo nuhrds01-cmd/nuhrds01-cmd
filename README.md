@@ -28,7 +28,7 @@ Based in Los Angeles. Online as **zer0** ([@script_kiddie](https://x.com/script_
 - 🪟 **Also shipping:** [Win11-Gaming-Optimization](https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization) — personal Windows 11 gaming, USB, Wi-Fi, and GPU tuning for the Predator.
 - 🌐 **Personal Hub:** [steph3n.cc](https://steph3n.cc)
 - 🧠 **Tinkering with:** Local LLMs (Ollama / Qwen), agentic coding workflows, and self-custody crypto infrastructure.
-- 📸 **Offline:** Street & portrait photography, Pokémon slab market tracking ([Courtyard](https://courtyard.io/user/thepokepond)), Cre8tions collectibles on [Drip.Haus](https://drip.haus/cre8tions/collectibles/all), and wrenching on an E64 BMW M6 V10.
+- 📸 **Offline:** Street & portrait photography, Pokémon slabs on [Courtyard](https://courtyard.io/user/thepokepond), Cre8tions collectibles on [Drip.Haus](https://drip.haus/cre8tions/collectibles/all), and wrenching on an E64 BMW M6 V10.
 
 ---
 
