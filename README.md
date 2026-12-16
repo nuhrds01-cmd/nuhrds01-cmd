@@ -9,6 +9,7 @@
 [![Instagram](https://img.shields.io/badge/@steph3n.cc-111111?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/steph3n.cc)
 [![YouTube](https://img.shields.io/badge/@cre8tions.x-111111?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@cre8tions.x)
 [![Steam](https://img.shields.io/badge/zer0--__---111111?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/zer0-_/)
+[![Xbox](https://img.shields.io/badge/Xbox-superuser_do%23908-111111?style=for-the-badge)](https://www.xbox.com/en-US/play/user/superuserdo908)
 [![Telegram](https://img.shields.io/badge/@psa__10-111111?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/psa_10)
 [![Drip.Haus](https://img.shields.io/badge/Drip.Haus-111111?style=for-the-badge)](https://drip.haus/cre8tions/collectibles/all)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/steph3ncastel)
