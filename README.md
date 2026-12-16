@@ -22,6 +22,7 @@
 Based in Los Angeles. Online as **zer0** ([@script_kiddie](https://x.com/script_kiddie)) — behavioral health tech, reformed script kiddie, and street & portrait photographer. I build lightweight, privacy-respecting tools to remove friction from daily workflows, from native macOS utilities to local LLM pipelines and custom pricing trackers.
 
 - 🔭 **Currently building:** [Veneer](https://github.com/nuhrds01-cmd/Veneer) — a native SwiftUI app for macOS 14+ that scans installed applications and swaps Finder & Dock icons via the macOSicons API. Version 1.1 is on GitHub.
+- 🐧 **Also shipping:** [libfprint-egis0576](https://github.com/nuhrds01-cmd/libfprint-egis0576) — a libfprint driver for the EgisTec EH576 (`1c7a:0576`), with an Arch/Omarchy PKGBUILD.
 - 🪟 **Also shipping:** [Win11-Gaming-Optimization](https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization) — personal Windows 11 gaming, USB, Wi-Fi, and GPU tuning for the Predator.
 - 🌐 **Personal Hub:** [steph3n.cc](https://steph3n.cc)
 - 🧠 **Tinkering with:** Local LLMs (Ollama / Qwen), agentic coding workflows, and self-custody crypto infrastructure.
@@ -44,6 +45,9 @@ Based in Los Angeles. Online as **zer0** ([@script_kiddie](https://x.com/script_
 
 <a href="https://github.com/nuhrds01-cmd/Veneer">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=nuhrds01-cmd&repo=Veneer&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Veneer Repo Card" />
+</a>
+<a href="https://github.com/nuhrds01-cmd/libfprint-egis0576">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nuhrds01-cmd&repo=libfprint-egis0576&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="libfprint-egis0576 Repo Card" />
 </a>
 <a href="https://github.com/nuhrds01-cmd/Win11-Gaming-Optimization">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=nuhrds01-cmd&repo=Win11-Gaming-Optimization&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Win11 Gaming Optimization Repo Card" />
